@@ -63,6 +63,11 @@ documents/applications/**
 # Personal job search tracking
 job_search_tracker.csv
 
+# Opportunity finder: personal settings (may contain an email app password) and output
+opportunity_finder/config.json
+opportunity_finder/seen_ids.json
+opportunity_finder/results/
+
 # Upskill reports (personal output)
 upskill/*.md
 

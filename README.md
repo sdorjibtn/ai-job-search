@@ -241,6 +241,10 @@ Give it your local job board's URL. The command investigates the portal (search-
 
 For a **country-agnostic** starting point, the repo also includes **`linkedin-search`** — a job-search skill built on LinkedIn's public, unauthenticated `jobs-guest` endpoints. It is field-agnostic, has **zero runtime dependencies** (runs with just `bun`), and takes the search location as an explicit flag, so it works for any market out of the box (`-l "Berlin, Germany"`, `-l "Mumbai, Maharashtra, India"`, `-l "Remote"`, …). It is intended for **personal use only** — automated access is against LinkedIn's Terms of Service, so keep volume low. See `.agents/skills/linkedin-search/SKILL.md`.
 
+### Development-sector opportunity finder
+
+`opportunity_finder/` is a standalone Python tool for international development and climate work. It collects vacancies, consultancies and firm tenders from official feeds and APIs (ReliefWeb, UN Careers, UNDP, World Bank, EU TED, organisation job boards, any RSS feed) and from job-alert emails in your own inbox (SEEK, Jora, Devex, UNGM, LinkedIn…). Results go into a weekly Excel file. See `opportunity_finder/README.md` for setup.
+
 ### Salary benchmarking
 
 The salary tool works with any salary data you provide (union statistics, Glassdoor exports, personal research, etc.). See `tools/README_SALARY_TOOL.md` for the expected format and setup. If you don't have salary data, the salary step is simply skipped.
