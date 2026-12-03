@@ -1,0 +1,174 @@
+{
+  "fields": {
+    "Climate & environment": [
+      "climate change",
+      "climate adaptation",
+      "adaptation",
+      "mitigation",
+      "NDC",
+      "nationally determined contribution",
+      "national adaptation plan",
+      "carbon market",
+      "Article 6",
+      "greenhouse gas",
+      "GHG inventory",
+      "low carbon",
+      "Green Climate Fund",
+      "GCF",
+      "biodiversity",
+      "ecosystem",
+      "conservation",
+      "nature-based solutions",
+      "natural resource management",
+      "forestry",
+      "forest",
+      "REDD+",
+      "environmental and social",
+      "safeguards",
+      "environment",
+      "environmental"
+    ],
+    "Disaster risk & resilience": [
+      "disaster risk",
+      "DRR",
+      "disaster management",
+      "early warning",
+      "resilience",
+      "preparedness",
+      "anticipatory action",
+      "hydromet",
+      "hydro-meteorological",
+      "meteorological",
+      "flood",
+      "landslide",
+      "GLOF",
+      "glacial lake",
+      "risk assessment",
+      "vulnerability assessment",
+      "emergency response"
+    ],
+    "Water, agriculture & food": [
+      "water resources",
+      "IWRM",
+      "WASH",
+      "water supply",
+      "sanitation",
+      "irrigation",
+      "watershed",
+      "climate-smart agriculture",
+      "agriculture",
+      "agricultural",
+      "food security",
+      "nutrition",
+      "livestock",
+      "rural development",
+      "value chain",
+      "fisheries"
+    ]
+  },
+  "countries": [
+    "Bhutan",
+    "Nepal",
+    "India",
+    "Bangladesh"
+  ],
+  "home_places": [
+    "Thimphu",
+    "Paro",
+    "Phuentsholing",
+    "Kathmandu",
+    "Dhaka",
+    "New Delhi"
+  ],
+  "include_international_and_remote": true,
+  "keep_types": {
+    "Consultancy": true,
+    "Staff job": true,
+    "Firm tender": true
+  },
+  "sources": {
+    "reliefweb": true,
+    "un_careers": true,
+    "undp": true,
+    "worldbank": true,
+    "ted": true,
+    "org_job_boards": true,
+    "rss_feeds": true,
+    "email_alerts": true
+  },
+  "reliefweb_appname": "PUT-YOUR-APPROVED-APPNAME-HERE",
+  "undp_country_codes": {
+    "Bhutan": "BTN",
+    "Nepal": "NEP",
+    "India": "IND",
+    "Bangladesh": "BGD"
+  },
+  "worldbank_days_back": 45,
+  "ted_days_back": 21,
+  "ted_cpv_prefixes": [
+    "907*",
+    "7131*",
+    "772*",
+    "71241*",
+    "79419*",
+    "73*",
+    "90711*"
+  ],
+  "org_job_boards": {
+    "greenhouse": [
+      "climatelead"
+    ],
+    "lever": [],
+    "workable": [],
+    "smartrecruiters": [],
+    "ashby": []
+  },
+  "rss_feeds": [
+    {
+      "name": "Bhutan RCSC",
+      "url": "https://rcsc.gov.bt/feed/",
+      "country": "Bhutan",
+      "mode": "vacancies"
+    },
+    {
+      "name": "Bhutan MFA vacancies",
+      "url": "https://www.mfa.gov.bt/tag/vacancy/feed/",
+      "country": "Bhutan",
+      "mode": "all"
+    },
+    {
+      "name": "Bhutan Ministry of Finance",
+      "url": "https://mof.gov.bt/feed/",
+      "country": "Bhutan",
+      "mode": "vacancies"
+    },
+    {
+      "name": "Bhutan Ministry of Home Affairs",
+      "url": "https://www.moha.gov.bt/feed/",
+      "country": "Bhutan",
+      "mode": "vacancies"
+    }
+  ],
+  "email_alerts": {
+    "imap_server": "imap.gmail.com",
+    "email": "",
+    "app_password": "",
+    "folder": "INBOX",
+    "days_back": 14,
+    "mode": "all",
+    "senders": {
+      "seek": "SEEK",
+      "jora": "Jora",
+      "devex": "Devex",
+      "ungm": "UNGM",
+      "linkedin": "LinkedIn",
+      "impactpool": "Impactpool",
+      "jobstreet": "Jobstreet",
+      "untalent": "UN Talent",
+      "unjobs": "UNjobs",
+      "idealist": "Idealist",
+      "indeed": "Indeed"
+    }
+  },
+  "output_folder": ""
+}
